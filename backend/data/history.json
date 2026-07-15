@@ -1,0 +1,20 @@
+[
+    {
+        "session_id": "e9b52d24-42a1-466b-acbc-f2694b261cf2",
+        "timestamp": "2026-07-15T15:21:25.598023",
+        "event_description": "Annula tech summit covering GEnrative AI",
+        "interests": [
+            "angel investing"
+        ],
+        "themes": [
+            "Technology",
+            "AI & Data Science",
+            "Design"
+        ],
+        "prompts": [
+            "Can you provide a good example of how you can use angel investors to accelerate your startup's success?",
+            "How do you think startups will grow in size and value over time?",
+            "What would you like to see as your next project?"
+        ]
+    }
+]
